@@ -1,2 +1,5 @@
 venv/
 .venv/
+
+# containerlab runtime dirs (created by clab deploy)
+clab-*/
