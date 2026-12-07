@@ -264,29 +264,13 @@ The last scenario wasn't run in this lab. In it, R2's Loopback10 is shut and uns
 
 After two or three flaps in a row the penalty crosses 2000 and R1 stops using the prefix. In `show ip bgp` a withdrawn prefix whose history is being kept is marked `h` (history), a suppressed one `d` (damped). `show ip bgp dampening flap-statistics` and `show ip bgp dampening dampened-paths` show the counters. R2 keeps advertising the prefix (`show ip bgp neighbors 10.1.1.1 advertised-routes`): suppression is a local decision on R1, which ignores the prefix until the penalty decays below 750, or until it's released by hand with `clear ip bgp dampening 10.140.217.0 255.255.255.0`. Dampening doesn't remove the cause of the instability, the flapping interface. It protects R1's neighbors from the churn by hiding an unstable prefix for a while.
 
-## Exam questions
+## Notes
 
-**Question 1** (scenario 1): R1 and R2 peer between loopbacks with only `remote-as` configured. The two correct answers are the ones with the static route, `update-source Loopback0` and **`disable-connected-check`**, on R1 towards `10.1.1.2` and on R2 towards `10.1.1.1`.
+Three BGP features are easy to confuse with dampening, but have nothing to do with an unstable prefix:
 
-- The two `ttl-security hops 1` options don't work: with `hops 1` the connected check stays on and the loopback session stays `Idle`, as tested above. `hops 2` would work.
-- The last option is labelled R2 but configures `router bgp 100` and a route to R2's own loopback.
-
-**Question 2** (scenario 2): the PE1–PE3 iBGP session doesn't come up, while the ping between the loopbacks works and PE1 receives an *administratively prohibited* ICMP from `10.0.12.2`. The answer is **"Remove the traffic filtering rules on P2 blocking the BGP communication between PE1 and PE3"**.
-
-- PE3 already uses its loopback as source, so "Ensure that the PE3 loopback address is used as a source" changes nothing.
-- "Disable sending ICMP unreachables on P2" only hides the symptom: the filter still drops the SYNs.
-- "P2 must have a route to PE3" is already true through OSPF, and P2 doesn't need BGP to forward the session.
-
-**Question 3** (scenario 4): R1 (here R2) sees the partner R3 (here R6) in `Idle` with `Connection refused by remote host`, while the ping works. The answer is **"R3: router bgp 6502, address-family ipv6, neighbor AB01:2011:7:100::1 activate"**.
-
-- The local router already has the neighbor activated: it's the side that tries to connect.
-- Both `ebgp-multihop 255` options are wrong: the routers are directly connected, the SYN arrives, and the refusal is an RST from the neighbor, not a TTL problem.
-
-**Question 4** (scenario 5): a prefix is repeatedly withdrawn and re-advertised. The answer is **`router bgp 100`, `bgp dampening`**.
-
-- `neighbor ... transport multi-session` uses a separate TCP session per address family, and has nothing to do with unstable prefixes.
-- `neighbor ... transport connection-mode passive` makes the router wait for the neighbor to open the TCP connection. It only changes who starts the session.
-- `bgp graceful-restart` keeps routes while a neighbor's BGP process restarts. It's about a session going down, not a single prefix flapping.
+- **`neighbor ... transport multi-session`** uses a separate TCP session per address family instead of one shared session.
+- **`neighbor ... transport connection-mode passive`** makes the router wait for the neighbor to open the TCP connection. It only changes who starts the session.
+- **`bgp graceful-restart`** keeps forwarding with the routes of a neighbor whose BGP process is restarting. It's about a session going down, not a single prefix flapping.
 
 ## Running the lab
 

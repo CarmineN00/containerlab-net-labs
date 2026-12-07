@@ -14,7 +14,7 @@ A [containerlab](https://containerlab.dev/) topology with 4 Cisco IOL routers ru
 - **Area 0**: A (Spoke 1), B (Center) and D. A and B run both address families with `router ospfv3`. D has no IPv4 address at all and runs the classic `ipv6 router ospf`.
 - **Area 2**: C (Spoke 2), connected to B with an IPv4-only link and running only the IPv4 address family.
 - **B is the ABR** between area 0 and area 2. Its Loopback0 (`10.2.2.2`, `2::2`) plays the "server at the Center site" of the exam question.
-- **The A–B `Et0/2` link** only has `ipv6 enable` and isn't part of OSPF. It belongs to the second scenario of the exercise (an adjacency on a /30), which isn't configured here (see [below](#exam-questions)).
+- **The A–B `Et0/2` link** only has `ipv6 enable` and isn't part of OSPF. It belongs to the second scenario of the exercise (an adjacency on a /30), which isn't configured here.
 
 | Config file | Hostname | Role | Loopback0 | Process | Router ID | Mgmt IP |
 |---|---|---|---|---|---|---|
@@ -153,18 +153,11 @@ IPv6 is needed on **both** ends. Removing `ipv6 enable` from B's `Ethernet1/0` b
 
 ![B: OSPFv3 interfaces per address family and neighbors grouped by AF, A in both, C only IPv4, D only IPv6](images/b_ospfv3_neighbors_per_af.png)
 
-## Exam questions
+## Notes
 
-**Question 1**: Spoke 1 users can reach the server at the Center site, Spoke 2 users can't. The answer is **"Configure IPv6 on the routers B and C interfaces"**, as shown above.
-
-- "Configure OSPFv2 on the routers B and C interfaces" would mean running a second routing protocol instead of fixing the one already configured.
-- "Configure encapsulation dot1q 78 on the router C interface" is ruled out by the working ping to `78.1.1.8`: the VLAN is already correct.
-- "Configure the Spoke 2 users IP on the router B OSPF domain" doesn't address the problem, which is the missing adjacency, not a missing prefix.
-
-**Question 2** (second scenario, the /30 between R1 and R2) isn't configured in this lab, together with the tasks on process numbers and area/VLAN mismatches. The answer is **`R2: ip address 10.10.10.9 255.255.255.252`**. In `10.10.10.8/30`, `10.10.10.11` is the broadcast address, so IOS rejects it and R2's interface is left without an IPv4 address. The other options are distractors:
-
-- The OSPFv3 process number is only locally significant: it isn't carried in the hellos and doesn't have to match between neighbors.
-- `ospfv3 network broadcast` changes nothing on Ethernet, where `BROADCAST` is already the default.
+- **The /30 scenario (not configured).** The exercise has a second part with an adjacency between R1 and R2 on `10.10.10.8/30`, where R2 is given `10.10.10.11`. That's the broadcast address of the subnet: IOS rejects it, and R2's interface is left without an IPv4 address, so the IPv4 address family can't come up. A host address (`10.10.10.9` or `.10`) fixes it.
+- **The OSPFv3 process number is locally significant.** It isn't carried in the hellos and doesn't have to match between neighbors, so `router ospfv3 1` on one side and `router ospfv3 2` on the other still form an adjacency.
+- **`ospfv3 network broadcast` on Ethernet changes nothing**: `BROADCAST` is already the default network type there.
 
 ## Running the lab
 
