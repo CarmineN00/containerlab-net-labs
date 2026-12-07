@@ -70,6 +70,8 @@ In inglese, con questa struttura:
 3. Una sezione `##` per concetto, ognuna con: perché serve → blocco di config rilevante (solo le righe utili, commentate `! R1`) → screenshot con alt text descrittivo → interpretazione dell'output con i valori reali.
 4. `## Running the lab`: `clab deploy` / `clab destroy --cleanup`, accesso ai nodi e uso di `lab_tools.py`. Il bridge host (con il comando `scripts/create_bridge.sh`) va citato **solo se il lab ne usa uno**; se non serve non scrivere nulla in proposito (niente "No host bridge is needed").
 
+Niente sezione `## Exam questions` con le risposte alle domande di verifica del PDF: se una di quelle risposte contiene un fatto utile, va nella sezione dello scenario a cui si riferisce. I fatti importanti che non riguardano nessuno degli scenari svolti (scenari non configurati, opzioni distrattrici, comandi simili da non confondere) vanno in una sezione `## Notes` prima di `## Running the lab`.
+
 Stile: prosa spiegata, non elenchi telegrafici dove serve un ragionamento; flag/stati/comandi esatti in backtick; link relativi agli altri lab quando un concetto è già spiegato lì.
 
 Se il `README.md` del lab è ancora la copia di un altro lab (succede quando la struttura viene creata copiando quella precedente), riscrivilo per intero.
