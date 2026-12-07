@@ -1,0 +1,14 @@
+name: cor-lab10-ipsec-cryptomap
+topology:
+  defaults:
+    kind: cisco_iol
+    image: vrnetlab/cisco_iol:17.18.02
+
+  nodes:
+    isp: { mgmt-ipv4: 172.20.20.10, mgmt-ipv6: 3fff:172:20:20::10, startup-config: configs/isp.cfg }
+    r1: { mgmt-ipv4: 172.20.20.20, mgmt-ipv6: 3fff:172:20:20::20, startup-config: configs/r1.cfg }
+    r2: { mgmt-ipv4: 172.20.20.30, mgmt-ipv6: 3fff:172:20:20::30, startup-config: configs/r2.cfg }
+
+  links:
+    - endpoints: ["isp:Ethernet0/1", "r1:Ethernet0/1"]
+    - endpoints: ["isp:Ethernet0/2", "r2:Ethernet0/1"]

@@ -4,7 +4,7 @@ A collection of [containerlab](https://containerlab.dev/) network labs used to e
 
 ## Lab status
 
-Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione Culturale](https://www.magnetico.cloud/). ENARSI labs live in `rs-labnn-<title>/` directories.
+Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione Culturale](https://www.magnetico.cloud/). ENARSI labs live in `enarsi/rs-labnn-<title>/` directories, ENCOR labs in `encore/cor-labnn-<title>/`.
 
 ✅ done (configured and documented) · 🧩 template ready (initial configs in place, exercise not done yet) · ⬜ to do (not in the repo yet)
 
@@ -29,33 +29,32 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 
 | # | Lab | Directory | Status |
 |---|---|---|---|
-| LAB01 | EIGRP and OSPF | — | ⬜ to do |
-| LAB02 | OSPF adjacencies | — | ⬜ to do |
-| LAB03 | OSPF multi-area | — | ⬜ to do |
-| LAB04 | OSPFv3 | — | ⬜ to do |
-| LAB05 | eBGP | — | ⬜ to do |
-| LAB06 | BGP best path | — | ⬜ to do |
-| LAB07 | PBR | — | ⬜ to do |
-| LAB08 | VRF-Lite | — | ⬜ to do |
-| LAB09 | GRE with VRF | — | ⬜ to do |
-| LAB10 | IPsec crypto map | — | ⬜ to do |
-| LAB11 | GRE over IPsec and VTI | — | ⬜ to do |
-| LAB12 | LISP | — | ⬜ to do |
-| LAB13 | HSRP | — | ⬜ to do |
-| LAB14 | VRRP | — | ⬜ to do |
-| LAB15 | GLBP | — | ⬜ to do |
-| LAB16 | NAT and PAT | — | ⬜ to do |
-| LAB17 | NTP | — | ⬜ to do |
-| LAB18 | Multicast PIM-SM | — | ⬜ to do |
-| LAB19 | Multicast SSM, Bidir-PIM and MSDP | — | ⬜ to do |
-| LAB20 | Diagnostics: Syslog and SNMP | — | ⬜ to do |
-| LAB21 | IP SLA and object tracking | — | ⬜ to do |
-| LAB22 | Flexible NetFlow | — | ⬜ to do |
-| LAB23 | SSH access and AAA | — | ⬜ to do |
-| LAB24 | ACL and CoPP | — | ⬜ to do |
-| LAB25 | QoS with MQC | — | ⬜ to do |
-| LAB26 | EEM | — | ⬜ to do |
-| LAB27 | Programmability: RESTCONF and NETCONF | — | ⬜ to do |
+| LAB01 | EIGRP and OSPF | [`cor-lab01-eigrp-ospf`](encore/cor-lab01-eigrp-ospf/) | 🧩 template ready |
+| LAB02 | OSPF adjacencies | [`cor-lab02-ospf-adiacenze`](encore/cor-lab02-ospf-adiacenze/) | 🧩 template ready |
+| LAB03 | OSPF multi-area | [`cor-lab03-ospf-multiarea`](encore/cor-lab03-ospf-multiarea/) | 🧩 template ready |
+| LAB04 | OSPFv3 | [`cor-lab04-ospfv3`](encore/cor-lab04-ospfv3/) | 🧩 template ready |
+| LAB05 | eBGP | [`cor-lab05-ebgp`](encore/cor-lab05-ebgp/) | 🧩 template ready |
+| LAB06 | BGP best path | [`cor-lab06-bgp-bestpath`](encore/cor-lab06-bgp-bestpath/) | 🧩 template ready |
+| LAB07 | PBR | [`cor-lab07-pbr`](encore/cor-lab07-pbr/) | 🧩 template ready |
+| LAB08 | VRF-Lite | [`cor-lab08-vrf-lite`](encore/cor-lab08-vrf-lite/) | 🧩 template ready |
+| LAB09 | GRE with VRF | [`cor-lab09-gre-vrf`](encore/cor-lab09-gre-vrf/) | 🧩 template ready |
+| LAB10 | IPsec crypto map | [`cor-lab10-ipsec-cryptomap`](encore/cor-lab10-ipsec-cryptomap/) | 🧩 template ready |
+| LAB11 | GRE over IPsec and VTI | [`cor-lab11-gre-ipsec-vti`](encore/cor-lab11-gre-ipsec-vti/) | 🧩 template ready |
+| LAB12 | LISP | [`cor-lab12-lisp`](encore/cor-lab12-lisp/) | 🧩 template ready |
+| LAB13 | HSRP | [`cor-lab13-hsrp`](encore/cor-lab13-hsrp/) | 🧩 template ready |
+| LAB14 | VRRP | [`cor-lab14-vrrp`](encore/cor-lab14-vrrp/) | 🧩 template ready |
+| LAB15 | GLBP | [`cor-lab15-glbp`](encore/cor-lab15-glbp/) | 🧩 template ready |
+| LAB16 | NAT and PAT | [`cor-lab16-nat-pat`](encore/cor-lab16-nat-pat/) | 🧩 template ready |
+| LAB17 | NTP | [`cor-lab17-ntp`](encore/cor-lab17-ntp/) | 🧩 template ready |
+| LAB18 | Multicast PIM-SM | [`cor-lab18-multicast-pim-sm`](encore/cor-lab18-multicast-pim-sm/) | 🧩 template ready |
+| LAB19 | Multicast SSM, Bidir-PIM and MSDP | [`cor-lab19-multicast-ssm-bidir-msdp`](encore/cor-lab19-multicast-ssm-bidir-msdp/) | 🧩 template ready |
+| LAB20 | Diagnostics: Syslog and SNMP | [`cor-lab20-diagnostica-syslog-snmp`](encore/cor-lab20-diagnostica-syslog-snmp/) | 🧩 template ready |
+| LAB21 | IP SLA and object tracking | [`cor-lab21-ipsla-tracking`](encore/cor-lab21-ipsla-tracking/) | 🧩 template ready |
+| LAB22 | Flexible NetFlow | [`cor-lab22-flexible-netflow`](encore/cor-lab22-flexible-netflow/) | 🧩 template ready |
+| LAB23 | SSH access and AAA | [`cor-lab23-accesso-ssh-aaa`](encore/cor-lab23-accesso-ssh-aaa/) | 🧩 template ready |
+| LAB24 | ACL and CoPP | [`cor-lab24-acl-copp`](encore/cor-lab24-acl-copp/) | 🧩 template ready |
+| LAB25 | QoS with MQC | [`cor-lab25-qos-mqc`](encore/cor-lab25-qos-mqc/) | 🧩 template ready |
+| LAB26 | EEM | [`cor-lab26-eem`](encore/cor-lab26-eem/) | 🧩 template ready |
 
 ## Common containerlab commands
 

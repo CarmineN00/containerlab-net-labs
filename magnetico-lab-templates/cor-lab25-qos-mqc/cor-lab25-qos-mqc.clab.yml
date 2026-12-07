@@ -1,0 +1,24 @@
+name: cor-lab25-qos-mqc
+topology:
+  defaults:
+    kind: cisco_iol
+    image: vrnetlab/cisco_iol:17.18.02
+
+  nodes:
+    r1: { mgmt-ipv4: 172.20.20.10, mgmt-ipv6: 3fff:172:20:20::10, startup-config: configs/r1.cfg }
+    r2: { mgmt-ipv4: 172.20.20.20, mgmt-ipv6: 3fff:172:20:20::20, startup-config: configs/r2.cfg }
+    r3: { mgmt-ipv4: 172.20.20.30, mgmt-ipv6: 3fff:172:20:20::30, startup-config: configs/r3.cfg }
+    h1: { mgmt-ipv4: 172.20.20.40, mgmt-ipv6: 3fff:172:20:20::40, startup-config: configs/h1.cfg }
+    h2: { mgmt-ipv4: 172.20.20.50, mgmt-ipv6: 3fff:172:20:20::50, startup-config: configs/h2.cfg }
+    srv: { mgmt-ipv4: 172.20.20.60, mgmt-ipv6: 3fff:172:20:20::60, startup-config: configs/srv.cfg }
+
+    br-cor25-v10:
+      kind: bridge
+
+  links:
+    - endpoints: ["r1:Ethernet0/1", "br-cor25-v10:r1-cor25"]
+    - endpoints: ["h1:Ethernet0/1", "br-cor25-v10:h1-cor25"]
+    - endpoints: ["h2:Ethernet0/1", "br-cor25-v10:h2-cor25"]
+    - endpoints: ["r1:Ethernet0/2", "r2:Ethernet0/1"]
+    - endpoints: ["r2:Ethernet0/2", "r3:Ethernet0/1"]
+    - endpoints: ["r3:Ethernet0/2", "srv:Ethernet0/1"]

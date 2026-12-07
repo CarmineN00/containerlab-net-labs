@@ -1,0 +1,25 @@
+name: cor-lab18-multicast-pim-sm
+topology:
+  defaults:
+    kind: cisco_iol
+    image: vrnetlab/cisco_iol:17.18.02
+
+  nodes:
+    r1: { mgmt-ipv4: 172.20.20.10, mgmt-ipv6: 3fff:172:20:20::10, startup-config: configs/r1.cfg }
+    r2: { mgmt-ipv4: 172.20.20.20, mgmt-ipv6: 3fff:172:20:20::20, startup-config: configs/r2.cfg }
+    r3: { mgmt-ipv4: 172.20.20.30, mgmt-ipv6: 3fff:172:20:20::30, startup-config: configs/r3.cfg }
+    src: { mgmt-ipv4: 172.20.20.40, mgmt-ipv6: 3fff:172:20:20::40, startup-config: configs/src.cfg }
+    rcv1: { mgmt-ipv4: 172.20.20.50, mgmt-ipv6: 3fff:172:20:20::50, startup-config: configs/rcv1.cfg }
+    rcv2: { mgmt-ipv4: 172.20.20.60, mgmt-ipv6: 3fff:172:20:20::60, startup-config: configs/rcv2.cfg }
+
+    br-cor18-v30:
+      kind: bridge
+
+  links:
+    - endpoints: ["r1:Ethernet0/1", "src:Ethernet0/1"]
+    - endpoints: ["r1:Ethernet0/2", "r2:Ethernet0/1"]
+    - endpoints: ["r1:Ethernet0/3", "r3:Ethernet0/1"]
+    - endpoints: ["r2:Ethernet0/2", "r3:Ethernet0/2"]
+    - endpoints: ["r3:Ethernet0/3", "br-cor18-v30:r3-cor18"]
+    - endpoints: ["rcv1:Ethernet0/1", "br-cor18-v30:rcv1-cor18"]
+    - endpoints: ["rcv2:Ethernet0/1", "br-cor18-v30:rcv2-cor18"]

@@ -1,0 +1,28 @@
+name: cor-lab22-flexible-netflow
+topology:
+  defaults:
+    kind: cisco_iol
+    image: vrnetlab/cisco_iol:17.18.02
+
+  nodes:
+    r1: { mgmt-ipv4: 172.20.20.10, mgmt-ipv6: 3fff:172:20:20::10, startup-config: configs/r1.cfg }
+    r2: { mgmt-ipv4: 172.20.20.20, mgmt-ipv6: 3fff:172:20:20::20, startup-config: configs/r2.cfg }
+    h1: { mgmt-ipv4: 172.20.20.30, mgmt-ipv6: 3fff:172:20:20::30, startup-config: configs/h1.cfg }
+    h2: { mgmt-ipv4: 172.20.20.40, mgmt-ipv6: 3fff:172:20:20::40, startup-config: configs/h2.cfg }
+    srv: { mgmt-ipv4: 172.20.20.50, mgmt-ipv6: 3fff:172:20:20::50, startup-config: configs/srv.cfg }
+    coll: { mgmt-ipv4: 172.20.20.60, mgmt-ipv6: 3fff:172:20:20::60, startup-config: configs/coll.cfg }
+
+    br-cor22-v10:
+      kind: bridge
+
+    br-cor22-v20:
+      kind: bridge
+
+  links:
+    - endpoints: ["r1:Ethernet0/1", "br-cor22-v10:r1-cor22"]
+    - endpoints: ["h1:Ethernet0/1", "br-cor22-v10:h1-cor22"]
+    - endpoints: ["h2:Ethernet0/1", "br-cor22-v10:h2-cor22"]
+    - endpoints: ["r1:Ethernet0/2", "r2:Ethernet0/1"]
+    - endpoints: ["r2:Ethernet0/2", "br-cor22-v20:r2-cor22"]
+    - endpoints: ["srv:Ethernet0/1", "br-cor22-v20:srv-cor22"]
+    - endpoints: ["coll:Ethernet0/1", "br-cor22-v20:coll-cor22"]
