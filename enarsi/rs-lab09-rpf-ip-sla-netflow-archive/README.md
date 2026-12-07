@@ -28,7 +28,7 @@ The topology file names the IOL interfaces directly (`Ethernet0/N`). `Ethernet0/
 
 ### Starting point
 
-`configs/` holds the **final** state with the tasks applied. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab09-rpf-ip-sla-netflow-archive/configs/`](../magnetico-lab-templates/rs-lab09-rpf-ip-sla-netflow-archive/configs/): IPv4 addressing and EIGRP only.
+`configs/` holds the **final** state with the tasks applied. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab09-rpf-ip-sla-netflow-archive/configs/`](../../magnetico-lab-templates/rs-lab09-rpf-ip-sla-netflow-archive/configs/): IPv4 addressing and EIGRP only.
 
 ## Unicast RPF on R1
 

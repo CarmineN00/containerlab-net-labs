@@ -12,18 +12,18 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 
 | # | Lab | Directory | Status |
 |---|---|---|---|
-| LAB01 | DMVPN | [`rs-lab01-dmvpn`](rs-lab01-dmvpn/) | ✅ done |
-| LAB02 | DMVPN phase 2 and 3 | [`rs-lab02-dmvpn-fase-2-e-3`](rs-lab02-dmvpn-fase-2-e-3/) | ✅ done |
-| LAB03 | DMVPN tunnel protection | [`rs-lab03-dmvpn-tunnel-protection`](rs-lab03-dmvpn-tunnel-protection/) | ✅ done |
-| LAB04 | VRF-Lite | [`rs-lab04-vrf-lite`](rs-lab04-vrf-lite/) | ✅ done |
-| LAB05 | BGP path selection | [`rs-lab05-bgp-path-selection`](rs-lab05-bgp-path-selection/) | ✅ done |
-| LAB06 | CoPP | [`rs-lab06-copp`](rs-lab06-copp/) | ✅ done |
-| LAB07 | OSPF | [`rs-lab07-ospf`](rs-lab07-ospf/) | ✅ done |
-| LAB08 | PBR and route redistribution | [`rs-lab08-pbr-route-redistribution`](rs-lab08-pbr-route-redistribution/) | ✅ done |
-| LAB09 | uRPF, IP SLA, NetFlow, Archive | [`rs-lab09-rpf-ip-sla-netflow-archive`](rs-lab09-rpf-ip-sla-netflow-archive/) | ✅ done |
-| LAB10 | OSPFv3 address families | [`rs-lab10-ospfv3-af`](rs-lab10-ospfv3-af/) | ✅ done |
-| LAB11 | BGP TTL control, loopback peering and IPv6 | [`rs-lab11-bgp-ttl-peering-ipv6`](rs-lab11-bgp-ttl-peering-ipv6/) | ✅ done |
-| LAB12 | MPLS LDP and L3VPN | [`rs-lab12-mpls-ldp-l3vpn`](rs-lab12-mpls-ldp-l3vpn/) | ✅ done |
+| LAB01 | DMVPN | [`rs-lab01-dmvpn`](enarsi/rs-lab01-dmvpn/) | ✅ done |
+| LAB02 | DMVPN phase 2 and 3 | [`rs-lab02-dmvpn-fase-2-e-3`](enarsi/rs-lab02-dmvpn-fase-2-e-3/) | ✅ done |
+| LAB03 | DMVPN tunnel protection | [`rs-lab03-dmvpn-tunnel-protection`](enarsi/rs-lab03-dmvpn-tunnel-protection/) | ✅ done |
+| LAB04 | VRF-Lite | [`rs-lab04-vrf-lite`](enarsi/rs-lab04-vrf-lite/) | ✅ done |
+| LAB05 | BGP path selection | [`rs-lab05-bgp-path-selection`](enarsi/rs-lab05-bgp-path-selection/) | ✅ done |
+| LAB06 | CoPP | [`rs-lab06-copp`](enarsi/rs-lab06-copp/) | ✅ done |
+| LAB07 | OSPF | [`rs-lab07-ospf`](enarsi/rs-lab07-ospf/) | ✅ done |
+| LAB08 | PBR and route redistribution | [`rs-lab08-pbr-route-redistribution`](enarsi/rs-lab08-pbr-route-redistribution/) | ✅ done |
+| LAB09 | uRPF, IP SLA, NetFlow, Archive | [`rs-lab09-rpf-ip-sla-netflow-archive`](enarsi/rs-lab09-rpf-ip-sla-netflow-archive/) | ✅ done |
+| LAB10 | OSPFv3 address families | [`rs-lab10-ospfv3-af`](enarsi/rs-lab10-ospfv3-af/) | ✅ done |
+| LAB11 | BGP TTL control, loopback peering and IPv6 | [`rs-lab11-bgp-ttl-peering-ipv6`](enarsi/rs-lab11-bgp-ttl-peering-ipv6/) | ✅ done |
+| LAB12 | MPLS LDP and L3VPN | [`rs-lab12-mpls-ldp-l3vpn`](enarsi/rs-lab12-mpls-ldp-l3vpn/) | ✅ done |
 
 ### ENCOR
 

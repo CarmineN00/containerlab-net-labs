@@ -34,7 +34,7 @@ In the course PDF every link is an 802.1Q subinterface of `Ethernet0/0` (`Ethern
 
 ### Starting point
 
-`configs/` holds the **final** state of the lab. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab11-bgp-ttl-peering-ipv6/configs/`](../magnetico-lab-templates/rs-lab11-bgp-ttl-peering-ipv6/configs/). In that state none of the three BGP sessions comes up, each for a different reason:
+`configs/` holds the **final** state of the lab. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab11-bgp-ttl-peering-ipv6/configs/`](../../magnetico-lab-templates/rs-lab11-bgp-ttl-peering-ipv6/configs/). In that state none of the three BGP sessions comes up, each for a different reason:
 
 | Session | Initial state | Cause |
 |---|---|---|

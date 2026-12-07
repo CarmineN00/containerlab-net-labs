@@ -34,7 +34,7 @@ In the course PDF every link is an 802.1Q subinterface of `Ethernet0/0` (for exa
 
 ### Starting point
 
-`configs/` holds the **final** state of the lab. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab10-ospfv3-af/configs/`](../magnetico-lab-templates/rs-lab10-ospfv3-af/configs/). They have the addressing and `ipv6 unicast-routing`, but no OSPF at all and no IPv6 on the B–C link.
+`configs/` holds the **final** state of the lab. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab10-ospfv3-af/configs/`](../../magnetico-lab-templates/rs-lab10-ospfv3-af/configs/). They have the addressing and `ipv6 unicast-routing`, but no OSPF at all and no IPv6 on the B–C link.
 
 ## One process, two address families
 

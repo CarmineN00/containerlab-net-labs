@@ -7,7 +7,7 @@ by [Magnetico Associazione Culturale](https://www.magnetico.cloud/).
 
 ## Topology
 
-A [containerlab](https://containerlab.dev/) topology with 5 Cisco IOL routers running OSPFv2 (`router ospf 1`) in two areas. Unlike the [OSPF lab](../ospf/README.md), which builds a multi-area design from scratch, this lab starts from a network that already works and asks to fine-tune it: make the loopbacks passive, control the DR/BDR election per segment, put back the default interface costs, authenticate the Area 1 adjacency with MD5, and advertise R1's Loopback0 as an external route whose metric grows along the path.
+A [containerlab](https://containerlab.dev/) topology with 5 Cisco IOL routers running OSPFv2 (`router ospf 1`) in two areas. Unlike the [OSPF lab](../../ospf/README.md), which builds a multi-area design from scratch, this lab starts from a network that already works and asks to fine-tune it: make the loopbacks passive, control the DR/BDR election per segment, put back the default interface costs, authenticate the Area 1 adjacency with MD5, and advertise R1's Loopback0 as an external route whose metric grows along the path.
 
 ![OSPF lab 07 topology](images/ospf-07_lab_topology.png)
 
@@ -40,7 +40,7 @@ The diagram in the course PDF swaps a few loopback addresses and masks (for exam
 
 ### Starting point
 
-`configs/` holds the **final** state with all the tasks applied. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab07-ospf/configs/`](../magnetico-lab-templates/rs-lab07-ospf/configs/). In that starting state all of R1–R3 is covered by `network 10.0.0.0 0.255.255.255 area 0` (R1's Loopback0 included), no interface is passive, every router has the default priority, and the R3–R5 link has `ip ospf cost 60` on both ends.
+`configs/` holds the **final** state with all the tasks applied. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab07-ospf/configs/`](../../magnetico-lab-templates/rs-lab07-ospf/configs/). In that starting state all of R1–R3 is covered by `network 10.0.0.0 0.255.255.255 area 0` (R1's Loopback0 included), no interface is passive, every router has the default priority, and the R3–R5 link has `ip ospf cost 60` on both ends.
 
 ## Passive loopbacks
 

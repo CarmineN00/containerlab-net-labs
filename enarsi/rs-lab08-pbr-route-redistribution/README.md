@@ -30,7 +30,7 @@ containerlab's `ethN` maps to IOL's `Ethernet0/N` for N ≤ 3, and `eth4` become
 
 ### Starting point
 
-`configs/` holds the **final** state with the tasks applied. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab08-pbr-route-redistribution/configs/`](../magnetico-lab-templates/rs-lab08-pbr-route-redistribution/configs/). In that state OSPF already works, EIGRP has no adjacencies at all, R2 translates everything with Et0/3's address, and nothing is redistributed between the two protocols.
+`configs/` holds the **final** state with the tasks applied. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab08-pbr-route-redistribution/configs/`](../../magnetico-lab-templates/rs-lab08-pbr-route-redistribution/configs/). In that state OSPF already works, EIGRP has no adjacencies at all, R2 translates everything with Et0/3's address, and nothing is redistributed between the two protocols.
 
 ## Fixing the EIGRP adjacencies
 

@@ -34,7 +34,7 @@ In the course PDF every link is an 802.1Q subinterface of `Ethernet0/0` (`Ethern
 
 ### Starting point
 
-`configs/` holds the **final** state of the lab. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab12-mpls-ldp-l3vpn/configs/`](../magnetico-lab-templates/rs-lab12-mpls-ldp-l3vpn/configs/). In that state the core already works: OSPF is up, the loopbacks are reachable as `/32`, and LDP has built its sessions. The customer sites, however, can't talk to each other.
+`configs/` holds the **final** state of the lab. The initial configs of the exercise are kept in [`magnetico-lab-templates/rs-lab12-mpls-ldp-l3vpn/configs/`](../../magnetico-lab-templates/rs-lab12-mpls-ldp-l3vpn/configs/). In that state the core already works: OSPF is up, the loopbacks are reachable as `/32`, and LDP has built its sessions. The customer sites, however, can't talk to each other.
 
 - **OSPF doesn't see the customer interface.** Every PE has `network 0.0.0.0 255.255.255.255 area 0`, yet `show ip ospf interface brief` on PE1 lists only Lo0 and Et0/2. An OSPF process belongs to one routing table: `router ospf 1` is bound to the global table, and an interface with `vrf forwarding CUSTOMER` doesn't exist for it, however wide the wildcard is. Running OSPF towards a customer needs a process inside the VRF (`router ospf <n> vrf CUSTOMER`).
 - **The PE-CE subnet lives only in the VRF.** On PE1, `198.51.100.0/30` is in `show ip route vrf CUSTOMER` and missing from `show ip route`, so `ping vrf CUSTOMER 198.51.100.1` works and `ping 198.51.100.1` doesn't. Customer routes stay in the VRF and core routes stay in the global table: the whole L3VPN is built on this separation.
