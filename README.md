@@ -29,7 +29,7 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 
 | # | Lab | Directory | Status |
 |---|---|---|---|
-| LAB01 | EIGRP and OSPF | [`cor-lab01-eigrp-ospf`](encore/cor-lab01-eigrp-ospf/) | 🧩 template ready |
+| LAB01 | EIGRP and OSPF | [`cor-lab01-eigrp-ospf`](encore/cor-lab01-eigrp-ospf/) | ✅ done |
 | LAB02 | OSPF adjacencies | [`cor-lab02-ospf-adiacenze`](encore/cor-lab02-ospf-adiacenze/) | 🧩 template ready |
 | LAB03 | OSPF multi-area | [`cor-lab03-ospf-multiarea`](encore/cor-lab03-ospf-multiarea/) | 🧩 template ready |
 | LAB04 | OSPFv3 | [`cor-lab04-ospfv3`](encore/cor-lab04-ospfv3/) | 🧩 template ready |
