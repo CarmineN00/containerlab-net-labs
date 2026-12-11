@@ -35,7 +35,7 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 | LAB04 | OSPFv3 | [`cor-lab04-ospfv3`](encore/cor-lab04-ospfv3/) | ✅ done |
 | LAB05 | eBGP | [`cor-lab05-ebgp`](encore/cor-lab05-ebgp/) | 🧩 template ready |
 | LAB06 | BGP best path | [`cor-lab06-bgp-bestpath`](encore/cor-lab06-bgp-bestpath/) | 🧩 template ready |
-| LAB07 | PBR | [`cor-lab07-pbr`](encore/cor-lab07-pbr/) | 🧩 template ready |
+| LAB07 | PBR | [`cor-lab07-pbr`](encore/cor-lab07-pbr/) | ✅ done |
 | LAB08 | VRF-Lite | [`cor-lab08-vrf-lite`](encore/cor-lab08-vrf-lite/) | 🧩 template ready |
 | LAB09 | GRE with VRF | [`cor-lab09-gre-vrf`](encore/cor-lab09-gre-vrf/) | 🧩 template ready |
 | LAB10 | IPsec crypto map | [`cor-lab10-ipsec-cryptomap`](encore/cor-lab10-ipsec-cryptomap/) | 🧩 template ready |
