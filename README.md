@@ -40,7 +40,7 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 | LAB09 | GRE with VRF | [`cor-lab09-gre-vrf`](encore/cor-lab09-gre-vrf/) | 🧩 template ready |
 | LAB10 | IPsec crypto map | [`cor-lab10-ipsec-cryptomap`](encore/cor-lab10-ipsec-cryptomap/) | 🧩 template ready |
 | LAB11 | GRE over IPsec and VTI | [`cor-lab11-gre-ipsec-vti`](encore/cor-lab11-gre-ipsec-vti/) | 🧩 template ready |
-| LAB12 | LISP | [`cor-lab12-lisp`](encore/cor-lab12-lisp/) | 🧩 template ready |
+| LAB12 | LISP | [`cor-lab12-lisp`](encore/cor-lab12-lisp/) | ✅ done |
 | LAB13 | HSRP | [`cor-lab13-hsrp`](encore/cor-lab13-hsrp/) | 🧩 template ready |
 | LAB14 | VRRP | [`cor-lab14-vrrp`](encore/cor-lab14-vrrp/) | 🧩 template ready |
 | LAB15 | GLBP | [`cor-lab15-glbp`](encore/cor-lab15-glbp/) | 🧩 template ready |
