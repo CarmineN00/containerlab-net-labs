@@ -46,7 +46,7 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 | LAB15 | GLBP | [`cor-lab15-glbp`](encore/cor-lab15-glbp/) | 🧩 template ready |
 | LAB16 | NAT and PAT | [`cor-lab16-nat-pat`](encore/cor-lab16-nat-pat/) | 🧩 template ready |
 | LAB17 | NTP | [`cor-lab17-ntp`](encore/cor-lab17-ntp/) | 🧩 template ready |
-| LAB18 | Multicast PIM-SM | [`cor-lab18-multicast-pim-sm`](encore/cor-lab18-multicast-pim-sm/) | 🧩 template ready |
+| LAB18 | Multicast PIM-SM | [`cor-lab18-multicast-pim-sm`](encore/cor-lab18-multicast-pim-sm/) | ✅ done |
 | LAB19 | Multicast SSM, Bidir-PIM and MSDP | [`cor-lab19-multicast-ssm-bidir-msdp`](encore/cor-lab19-multicast-ssm-bidir-msdp/) | 🧩 template ready |
 | LAB20 | Diagnostics: Syslog and SNMP | [`cor-lab20-diagnostica-syslog-snmp`](encore/cor-lab20-diagnostica-syslog-snmp/) | 🧩 template ready |
 | LAB21 | IP SLA and object tracking | [`cor-lab21-ipsla-tracking`](encore/cor-lab21-ipsla-tracking/) | 🧩 template ready |
