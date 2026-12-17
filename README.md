@@ -48,7 +48,7 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 | LAB17 | NTP | [`cor-lab17-ntp`](encore/cor-lab17-ntp/) | 🧩 template ready |
 | LAB18 | Multicast PIM-SM | [`cor-lab18-multicast-pim-sm`](encore/cor-lab18-multicast-pim-sm/) | ✅ done |
 | LAB19 | Multicast SSM, Bidir-PIM and MSDP | [`cor-lab19-multicast-ssm-bidir-msdp`](encore/cor-lab19-multicast-ssm-bidir-msdp/) | 🧩 template ready |
-| LAB20 | Diagnostics: Syslog and SNMP | [`cor-lab20-diagnostica-syslog-snmp`](encore/cor-lab20-diagnostica-syslog-snmp/) | 🧩 template ready |
+| LAB20 | Diagnostics: Syslog and SNMP | [`cor-lab20-diagnostica-syslog-snmp`](encore/cor-lab20-diagnostica-syslog-snmp/) | ✅ done |
 | LAB21 | IP SLA and object tracking | [`cor-lab21-ipsla-tracking`](encore/cor-lab21-ipsla-tracking/) | 🧩 template ready |
 | LAB22 | Flexible NetFlow | [`cor-lab22-flexible-netflow`](encore/cor-lab22-flexible-netflow/) | 🧩 template ready |
 | LAB23 | SSH access and AAA | [`cor-lab23-accesso-ssh-aaa`](encore/cor-lab23-accesso-ssh-aaa/) | 🧩 template ready |
