@@ -54,7 +54,7 @@ Labs from the ENARSI and ENCOR Hands-On v1.0 courses by [Magnetico Associazione 
 | LAB23 | SSH access and AAA | [`cor-lab23-accesso-ssh-aaa`](encore/cor-lab23-accesso-ssh-aaa/) | 🧩 template ready |
 | LAB24 | ACL and CoPP | [`cor-lab24-acl-copp`](encore/cor-lab24-acl-copp/) | 🧩 template ready |
 | LAB25 | QoS with MQC | [`cor-lab25-qos-mqc`](encore/cor-lab25-qos-mqc/) | 🧩 template ready |
-| LAB26 | EEM | [`cor-lab26-eem`](encore/cor-lab26-eem/) | 🧩 template ready |
+| LAB26 | EEM | [`cor-lab26-eem`](encore/cor-lab26-eem/) | ✅ done |
 
 ## Common containerlab commands
 
